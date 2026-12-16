@@ -144,8 +144,8 @@
     "audience": "open_to_public"
   },
   {
-    "id": "3167aa7e6da1183f",
-    "title": "Winter 26-27 Canvas Overview Sessions",
+    "id": "efda73ad451ccb32",
+    "title": "Winter 2027 Canvas Overview Sessions",
     "start": "2026-12-15T12:00:00-08:00",
     "end": "2026-12-15T13:00:00-08:00",
     "location": null,
@@ -288,6 +288,18 @@
     "audience": "stanford_only"
   },
   {
+    "id": "2e12a31977973399",
+    "title": "Intramural Sports Registration Opens",
+    "start": "2026-12-16T09:00:00-08:00",
+    "end": null,
+    "location": null,
+    "url": "https://events.stanford.edu/event/intramural-sports-registration-opens",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Ready for some friendly competition? Intramural Sports registration opens December 16 at 9 AM! Whether you're looking to compete, stay active, or connect with new people, Intramural Sports offers a great way to get involved and have fun. Gather your friends, create a team, and g…",
+    "audience": "stanford_only"
+  },
+  {
     "id": "829d3f26fc538b7a",
     "title": "Walk the Labyrinth at MemChu",
     "start": "2026-12-16T09:00:00-08:00",
@@ -372,8 +384,8 @@
     "audience": "open_to_public"
   },
   {
-    "id": "da93b58fb7fed525",
-    "title": "Winter 26-27 Canvas Overview Sessions",
+    "id": "94570774773e1fd8",
+    "title": "Winter 2027 Canvas Overview Sessions",
     "start": "2026-12-16T12:00:00-08:00",
     "end": "2026-12-16T13:00:00-08:00",
     "location": null,
@@ -3144,6 +3156,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "a5018009e4a36fca",
+    "title": "Stanford Energy Seminar",
+    "start": "2027-01-04T16:30:00-08:00",
+    "end": "2027-01-04T17:20:00-08:00",
+    "location": "Shriram Center, Room 104, 443 Via Ortega, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/stanford-energy-seminar-jan042027",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "The Stanford Energy Seminar has been a mainstay of energy engagement at Stanford for nearly 20 years and is one of the flagship programs of the Precourt Institute for Energy. We aim to bring a wide variety of perspectives to the Stanford community – academics, entrepreneurs, uti…",
+    "audience": "open_to_public"
+  },
+  {
     "id": "5e6dc2e5679d4312",
     "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
     "start": "2027-01-05T00:00:00-08:00",
@@ -3228,8 +3252,8 @@
     "audience": "open_to_public"
   },
   {
-    "id": "2702b3f7095e926b",
-    "title": "Winter 26-27 Canvas Overview Sessions",
+    "id": "e4cf298f71600049",
+    "title": "Winter 2027 Canvas Overview Sessions",
     "start": "2027-01-05T12:00:00-08:00",
     "end": "2027-01-05T13:00:00-08:00",
     "location": null,
@@ -3384,8 +3408,20 @@
     "audience": "open_to_public"
   },
   {
-    "id": "9c915e4053a1de56",
-    "title": "Winter 26-27 Canvas Overview Sessions",
+    "id": "fe422f310a66298d",
+    "title": "Trip Sign Up Day",
+    "start": "2027-01-06T12:00:00-08:00",
+    "end": null,
+    "location": "Arrillaga Outdoor Education & Recreation Center, Room Outdoor Center, 285 Santa Teresa St, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/trip-sign-up-day",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Don't forget to mark your calendar! Trip Sign Up Day for Adventure Weekend Trips is scheduled for Wednesday, January 6th, at the Outdoor Center (AOERC). To secure your spot, make sure to obtain a lottery number at the Outdoor Center between 12:00 PM and 4:30 PM on Wednesday,Janu…",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "85c96f0ab54f926e",
+    "title": "Winter 2027 Canvas Overview Sessions",
     "start": "2027-01-06T12:00:00-08:00",
     "end": "2027-01-06T13:00:00-08:00",
     "location": null,
@@ -3540,6 +3576,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "ec3f15aa9f859ad9",
+    "title": "Climber Coffee",
+    "start": "2027-01-07T08:00:00-08:00",
+    "end": "2027-01-07T10:00:00-08:00",
+    "location": "Arrillaga Outdoor Education & Recreation Center, 285 Santa Teresa St, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/climber-coffee",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Join us for our monthly climber coffee meet-up at the Outdoor Center! Meet fellow climbers, enjoy free coffee, and talk about current events in the climbing world. This event is open to all, regardless of experience, on the first Thursday of every month. Bring your own mug!",
+    "audience": "stanford_only"
+  },
+  {
     "id": "c665537d67b2ad15",
     "title": "Financial Counseling with Fidelity (SLAC Campus, Bldg 53, Room 4050) (By Appointment Only)",
     "start": "2027-01-07T08:00:00-08:00",
@@ -3672,6 +3720,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "2593c724d02ae251",
+    "title": "Residential Student Leader Recruitment Fair: RF Houses",
+    "start": "2027-01-07T18:00:00-08:00",
+    "end": "2027-01-07T20:00:00-08:00",
+    "location": "Tresidder Oak Lounge, 459 Lagunita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/residential-student-leader-recruitment-fair-rf-houses",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Interested in serving as a resident assistant or ethnic theme associate for the 2027-28 academic year in a community with Resident Fellows? We invite you to attend the Residential Student Leader (RSL) Recruitment Fair to connect with Resident Fellows and current student leaders!…",
+    "audience": "stanford_only"
+  },
+  {
     "id": "1950b5edacdd28b4",
     "title": "Undying Dissent in Tehran: Updated Archive of Protests in Tehran",
     "start": "2027-01-07T18:30:00-08:00",
@@ -3766,6 +3826,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…",
     "audience": "stanford_only"
+  },
+  {
+    "id": "9004cc34b1bdcb85",
+    "title": "OMAC Coffee & Donuts",
+    "start": "2027-01-08T09:00:00-08:00",
+    "end": null,
+    "location": "Old Union, Room 2nd Floor, 520 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/office-for-military-affiliated-communities-coffee-donuts",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Grab a donut and meet the folks from the Office for Military-Affiliated Communities - no agendas, just conversation. This casual coffee hour is for veterans, active-duty service members, reservists, and military-linked students to swap stories, discover campus resources, and bui…",
+    "audience": "unknown"
   },
   {
     "id": "dbd659bace9b54f4",
@@ -3921,6 +3993,30 @@
     "source_name": "Stanford Events (Localist)",
     "source_url": "https://events.stanford.edu/",
     "description": "Weekly All Recovery Meeting at The Well House",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "fbf3ea4627d3b411",
+    "title": "OMAC First Fridays",
+    "start": "2027-01-08T17:00:00-08:00",
+    "end": "2027-01-08T19:00:00-08:00",
+    "location": "EVGR pub & beer Garden, 716 Serra St., Stanford CA 94305",
+    "url": "https://events.stanford.edu/event/omac-first-fridays",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Every first Friday, the Office for Military-Affiliated Communities hosts OMAC First Fridays at EVGR Pub & Beer Garden — a casual hangout for students, staff, veterans, and families. Expect friendly faces, easy conversation, and options for food and drink. Perfect for networking…",
+    "audience": "unknown"
+  },
+  {
+    "id": "f44c95478ba00310",
+    "title": "Residential Student Leader Recruitment Fair: Row/Independent Houses",
+    "start": "2027-01-08T18:00:00-08:00",
+    "end": "2027-01-08T20:00:00-08:00",
+    "location": "572 Mayfield, 572 Mayfield Ave, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/residential-student-leader-recruitment-fair-rowindependent-houses",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Interested in serving as a resident assistant for the 2027-28 academic year in a Row house or independent community? We invite you to attend the Residential Student Leader Recruitment Fair to connect with current student leaders! To learn more about the residential student leade…",
     "audience": "stanford_only"
   },
   {
@@ -4419,6 +4515,18 @@
     "audience": "unknown"
   },
   {
+    "id": "8e6fe7bb35f92d45",
+    "title": "Stanford Energy Seminar | Wendy Gu, Associate Professor, Mechanical Engineering, Stanford University",
+    "start": "2027-01-11T16:30:00-08:00",
+    "end": "2027-01-11T17:20:00-08:00",
+    "location": "Shriram Center, Room 104, 443 Via Ortega, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/stanford-energy-seminar-wendy-gu-jan112027",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "The Stanford Energy Seminar has been a mainstay of energy engagement at Stanford for nearly 20 years and is one of the flagship programs of the Precourt Institute for Energy. We aim to bring a wide variety of perspectives to the Stanford community – academics, entrepreneurs, uti…",
+    "audience": "open_to_public"
+  },
+  {
     "id": "6d4aca1b5bb2c635",
     "title": "The 2027 Michel Serres Distinguished Lecture: Céline Spector",
     "start": "2027-01-11T17:30:00-08:00",
@@ -4884,6 +4992,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "7038966fe7352607",
+    "title": "L.A.S.E.R. talks:  Biodesign, AI, Automated Reasoning",
+    "start": "2027-01-13T17:30:00-08:00",
+    "end": "2027-01-13T19:30:00-08:00",
+    "location": "The Hub, Stanford Research Park  3215 Porter Dr, Palo Alto, CA 94304 (free parking at 3165 Porter)",
+    "url": "https://events.stanford.edu/event/laser-talks-biodesign-ai-automated-reasoning",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Date: 13 January 2027 at 5:30pm Location: The Hub at Stanford Research Park (3215 Porter Dr). Please park at 3165 Porter (free), end of the parking lot. The LASERs (Leonardo Art Science Evening Rendezvous) are an international program of evening gatherings that bring artists and…",
+    "audience": "open_to_public"
+  },
+  {
     "id": "fdc77a3b32039bf0",
     "title": "Global Studies Internship Program Information Session",
     "start": "2027-01-13T18:00:00-08:00",
@@ -5209,6 +5329,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Please join us in celebrating Erick Rodriguez, Zoe Winston, and Ben Nguyen as they are promoted to the rank of First Lieutenant in the United States Army. Event Details: Date: Thursday, January 14, 2027 Time: 3:30 PM – 4:30 PM Location: Welcoming Pavilion, Traitel Building (Hoov…",
     "audience": "unknown"
+  },
+  {
+    "id": "ec7e27a830da051d",
+    "title": "A Fireside Chat with His Excellency Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability",
+    "start": "2027-01-14T16:00:00-08:00",
+    "end": "2027-01-14T17:30:00-08:00",
+    "location": "Encina Hall, Room Philippines Conference Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/a-fireside-chat-with-his-excellency-prof-yodchanan-wongsawat-protecting-the-mekong-through-responsible-mining-and-mineral-traceability-1799",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Join us for a frank conversation with Thailand's Deputy Prime Minister and Minister of Higher Education, Science, Research and Innovation about a shared river, the global race for critical minerals, and who is responsible when environmental pollution crosses borders. The Southea…",
+    "audience": "open_to_public"
   },
   {
     "id": "8adfa0fefa7979a1",

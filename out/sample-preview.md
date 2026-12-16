@@ -1,6 +1,6 @@
 # Stanford events
 
-_Generated 2026-12-15 00:22 PST_
+_Generated 2026-12-15 20:58 PST_
 
 ## 2026-12-15 Tuesday
 
@@ -38,7 +38,7 @@ _Generated 2026-12-15 00:22 PST_
 - **A Vision of Paris: The Roxane Debuisson Collection at Stanford** — 10:00 AM – 6:00 PM @ Green Library, Bing Wing, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford)
   - Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…
-- **Winter 26-27 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
+- **Winter 2027 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/winter-26-27-canvas-overview-sessions)
   - Need help setting up your Canvas course or have questions about Canvas? We are offering Canvas sessions via Zoom. *Must access Zoom and authenticate utilizing your Stanford email account. Passcode: 808259 Meeting ID: 918 5587 6221 Basic Canvas Overview: Tuesday, December 15th @1…
 - **Electric Contrasts: the Art of the Detail** — 1:00 PM – 5:00 PM @ McMurtry Building, Room Bowes Art & Architecture Library, 2nd floor. Visitors: Please call 650-723-3408 for building/elevator access., 355 Roth Way, Stanford, CA 94305 · _Public_
@@ -77,6 +77,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Financial Counseling with Fidelity (Virtual Only)** — 8:00 AM – 5:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/financial-counseling-with-fidelity-virtual-only-1847)
   - Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…
+- **Intramural Sports Registration Opens** — 9:00 AM · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/intramural-sports-registration-opens)
+  - Ready for some friendly competition? Intramural Sports registration opens December 16 at 9 AM! Whether you're looking to compete, stay active, or connect with new people, Intramural Sports offers a great way to get involved and have fun. Gather your friends, create a team, and g…
 - **Walk the Labyrinth at MemChu** — 9:00 AM – 4:00 PM @ Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/walk-the-labyrinth-at-memchu)
   - The labyrinth is an ancient pattern found in many cultures around the world. Labyrinth designs were found on poetry, tables, and tiles that date back as far as 5000 years. The looping, spiraling walking path rolled out onto the Stanford Memorial Church chancel every week is base…
@@ -98,7 +101,7 @@ _Generated 2026-12-15 00:22 PST_
 - **Mental Health Technology + Innovation Hubinar: Q&A with Psychiatry Grand Rounds speaker, Kimberly Van Orden, PhD** — 12:00 PM – 1:00 PM · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/vanorden)
   - The Tech Hub is delighted to welcome Stanford Psychiatry Grand Rounds speaker, Dr. Kimberly Van Orden , PhD, of University of Rochester Medicine to join us for an informal Q&A session on December 16th, 12-1pm PT. This discussion will expand upon themes covered in her Grand Round…
-- **Winter 26-27 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
+- **Winter 2027 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/winter-26-27-canvas-overview-sessions)
   - Need help setting up your Canvas course or have questions about Canvas? We are offering Canvas sessions via Zoom. *Must access Zoom and authenticate utilizing your Stanford email account. Passcode: 808259 Meeting ID: 918 5587 6221 Basic Canvas Overview: Tuesday, December 15th @1…
 - **Lunchtime Recitals & Communi-Tea** — 12:15 PM – 1:15 PM @ Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305 · _Public_
@@ -824,6 +827,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Patty Chang: surfacing** — 11:00 AM – 5:00 PM @ Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/patty-chang-surfacing)
   - Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…
+- **Stanford Energy Seminar** — 4:30 PM – 5:20 PM @ Shriram Center, Room 104, 443 Via Ortega, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/stanford-energy-seminar-jan042027)
+  - The Stanford Energy Seminar has been a mainstay of energy engagement at Stanford for nearly 20 years and is one of the flagship programs of the Precourt Institute for Energy. We aim to bring a wide variety of perspectives to the Stanford community – academics, entrepreneurs, uti…
 
 ## 2027-01-05 Tuesday
 
@@ -848,7 +854,7 @@ _Generated 2026-12-15 00:22 PST_
 - **Convenient Morality: Public Opinion on Wartime Conduct | Nivedita Jhunjhunwala** — 12:00 PM – 1:15 PM @ Encina Hall, Room William J. Perry Conference Room, 616 Jane Stanford Way, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/convenient-morality-public-opinion-on-wartime-conduct-nivedita-jhunjhunwala)
   - About the event: Why do individuals respond differently to violations of international law during war time depending on who commits them? This paper argues that public judgments of wartime violations involve two distinct processes: condemnation of the violation and attribution o…
-- **Winter 26-27 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
+- **Winter 2027 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/winter-26-27-canvas-overview-sessions)
   - Need help setting up your Canvas course or have questions about Canvas? We are offering Canvas sessions via Zoom. *Must access Zoom and authenticate utilizing your Stanford email account. Passcode: 808259 Meeting ID: 918 5587 6221 Basic Canvas Overview: Tuesday, December 15th @1…
 - **Democracy and Disagreement: Campaign Finance with Burt Neuborne and Eugene Voloch** — 3:00 PM – 4:50 PM @ GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305 · _Public_
@@ -889,7 +895,10 @@ _Generated 2026-12-15 00:22 PST_
 - **Mental Health Technology + Innovation Hubinar: Who Decides What Good Looks Like? Benchmarking AI for Mental Health** — 12:00 PM – 1:00 PM · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/whodecideswhatgoodlookslike)
   - Join us on January 6th 12-1pm PT for a panel discussion entitled, "Who decides what good looks like? Benchmarking AI for Mental Health,” co-sponsored with Stanford University's CREATE ALACRITY Center. Panelists will include: Dr. Emily Dworkin, PhD, Senior Clinical Safety Officer…
-- **Winter 26-27 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
+- **Trip Sign Up Day** — 12:00 PM @ Arrillaga Outdoor Education & Recreation Center, Room Outdoor Center, 285 Santa Teresa St, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/trip-sign-up-day)
+  - Don't forget to mark your calendar! Trip Sign Up Day for Adventure Weekend Trips is scheduled for Wednesday, January 6th, at the Outdoor Center (AOERC). To secure your spot, make sure to obtain a lottery number at the Outdoor Center between 12:00 PM and 4:30 PM on Wednesday,Janu…
+- **Winter 2027 Canvas Overview Sessions** — 12:00 PM – 1:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/winter-26-27-canvas-overview-sessions)
   - Need help setting up your Canvas course or have questions about Canvas? We are offering Canvas sessions via Zoom. *Must access Zoom and authenticate utilizing your Stanford email account. Passcode: 808259 Meeting ID: 918 5587 6221 Basic Canvas Overview: Tuesday, December 15th @1…
 - **Microbiology & Immunology Wednesday Seminar:  Bollyky & Kirkegaard Labs - Tiffany Luong “Development of preclinical models for phage therapy” and Nicole Stark "Investigating the Mechanism of Action of Flavivirus Protease Inhibitors"** — 12:30 PM – 1:30 PM @ E.D. Stone - Alway Building, Room M106, 300 Pasteur Dr , Palo Alto, CA 94304 · _Stanford only_
@@ -930,6 +939,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Text Machines: Scarlet Thread of the Digital Order (1883-2026)** — All day @ Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026)
   - Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…
+- **Climber Coffee** — 8:00 AM – 10:00 AM @ Arrillaga Outdoor Education & Recreation Center, 285 Santa Teresa St, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/climber-coffee)
+  - Join us for our monthly climber coffee meet-up at the Outdoor Center! Meet fellow climbers, enjoy free coffee, and talk about current events in the climbing world. This event is open to all, regardless of experience, on the first Thursday of every month. Bring your own mug!
 - **Financial Counseling with Fidelity (SLAC Campus, Bldg 53, Room 4050) (By Appointment Only)** — 8:00 AM – 5:00 PM @ SLAC National Accelerator Laboratory, Room Bldg 53, Conference Room 4050 (Room 053-4050, Yosemite Conf Room), 2575 Sand Hill Rd, Menlo Park, CA 94025 · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/financial-counseling-with-fidelity-slac-campus-bldg-53-room-4050-by-appointment-only)
   - Please note: SLAC onsite appointments are for SLAC Active Staff only due to security access reasons. Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best stra…
@@ -962,6 +974,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Emergent Properties: Decennial Reflections on Collections** — 1:00 PM – 5:00 PM @ David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/emergent-properties)
   - In 2026 the David Rumsey Map Center celebrates its tenth year—a moment to reflect on how the Center has added value to scholarship on campus and around the world. Our collections are vast and not bounded by geography, spanning the 15th century to the present. Yet over the last d…
+- **Residential Student Leader Recruitment Fair: RF Houses** — 6:00 PM – 8:00 PM @ Tresidder Oak Lounge, 459 Lagunita Drive, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/residential-student-leader-recruitment-fair-rf-houses)
+  - Interested in serving as a resident assistant or ethnic theme associate for the 2027-28 academic year in a community with Resident Fellows? We invite you to attend the Residential Student Leader (RSL) Recruitment Fair to connect with Resident Fellows and current student leaders!…
 - **Undying Dissent in Tehran: Updated Archive of Protests in Tehran** — 6:30 PM – 8:00 PM @ In person at Stanford · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/undying-dissent-in-tehran-updated-archive-of-protests-in-tehran)
   - Continuing the project archiving protests in Tehran, this event will discuss findings from newly archived protests spanning 2024 through February 2026. The new findings cover a major wave of nationwide protests between December 2025 and February 2026 which reached its peak on Ja…
@@ -989,6 +1004,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Financial Counseling with Fidelity (Virtual Only)** — 8:00 AM – 5:00 PM · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/financial-counseling-with-fidelity-virtual-only-9104)
   - Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…
+- **OMAC Coffee & Donuts** — 9:00 AM @ Old Union, Room 2nd Floor, 520 Lasuen Mall, Stanford, CA 94305 · _Unknown_
+  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/office-for-military-affiliated-communities-coffee-donuts)
+  - Grab a donut and meet the folks from the Office for Military-Affiliated Communities - no agendas, just conversation. This casual coffee hour is for veterans, active-duty service members, reservists, and military-linked students to swap stories, discover campus resources, and bui…
 - **Emergent Properties: Decennial Reflections on Collections** — 9:30 AM – 5:00 PM @ David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/emergent-properties)
   - In 2026 the David Rumsey Map Center celebrates its tenth year—a moment to reflect on how the Center has added value to scholarship on campus and around the world. Our collections are vast and not bounded by geography, spanning the 15th century to the present. Yet over the last d…
@@ -1028,6 +1046,12 @@ _Generated 2026-12-15 00:22 PST_
 - **All Recovery Meeting** — 5:00 PM – 6:00 PM @ The Well House, Room Computer Cluster, downstairs, 562 Mayfield Ave Stanford, CA 94305 · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/all-recovery-meeting-2342)
   - Weekly All Recovery Meeting at The Well House
+- **OMAC First Fridays** — 5:00 PM – 7:00 PM @ EVGR pub & beer Garden, 716 Serra St., Stanford CA 94305 · _Unknown_
+  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/omac-first-fridays)
+  - Every first Friday, the Office for Military-Affiliated Communities hosts OMAC First Fridays at EVGR Pub & Beer Garden — a casual hangout for students, staff, veterans, and families. Expect friendly faces, easy conversation, and options for food and drink. Perfect for networking…
+- **Residential Student Leader Recruitment Fair: Row/Independent Houses** — 6:00 PM – 8:00 PM @ 572 Mayfield, 572 Mayfield Ave, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/residential-student-leader-recruitment-fair-rowindependent-houses)
+  - Interested in serving as a resident assistant for the 2027-28 academic year in a Row house or independent community? We invite you to attend the Residential Student Leader Recruitment Fair to connect with current student leaders! To learn more about the residential student leade…
 
 ## 2027-01-09 Saturday
 
@@ -1160,6 +1184,9 @@ _Generated 2026-12-15 00:22 PST_
 - **Introduction to Taiko** — 4:30 PM @ The Studio · _Unknown_
   - source: Stanford Live · audience: `unknown` · [link](https://live.stanford.edu/education-and-engagement/k-12-students-and-teachers/26-27-matinees-and-workshops/san-jose-taiko/)
   - San Jose Taiko has captivated global audiences with the powerful, spellbinding, and propulsive sounds of taiko, the Japanese drum. Founded in 1973 by young Asian Americans searching for a way to convey their experiences as third generation Japanese Americans, or Sansei, company…
+- **Stanford Energy Seminar | Wendy Gu, Associate Professor, Mechanical Engineering, Stanford University** — 4:30 PM – 5:20 PM @ Shriram Center, Room 104, 443 Via Ortega, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/stanford-energy-seminar-wendy-gu-jan112027)
+  - The Stanford Energy Seminar has been a mainstay of energy engagement at Stanford for nearly 20 years and is one of the flagship programs of the Precourt Institute for Energy. We aim to bring a wide variety of perspectives to the Stanford community – academics, entrepreneurs, uti…
 - **The 2027 Michel Serres Distinguished Lecture: Céline Spector** — 5:30 PM – 7:00 PM @ Room TBD · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/the-2027-michel-serres-distinguished-lecture-celine-spector)
   - The Department of French and Italian presents: The 2027 Michel Serres Distinguished Lecture Céline Spector, professor at Université Paris-Sorbonne, Department of Philosophy Origins of sociology: The Social Contract of Rousseau by Émile Durkheim (1918) This contribution proposes…
@@ -1277,6 +1304,9 @@ _Generated 2026-12-15 00:22 PST_
 - **The Long History of Amanuenses: Aides to Scholars and Authors from Antiquity to AI** — 4:30 PM – 6:00 PM @ East Asian Library, Room 338, 557 Escondido Mall · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/the-long-history-of-amanuenses-aides-to-scholars-and-authors-from-antiquity-to-ai-6807)
   - The techniques for making texts have changed across multiple media and historical contexts since antiquity, but a regular feature of the work of authors and scholars through all those changes is the reliance on helpers or amanuenses. Blair will discuss the factors that have made…
+- **L.A.S.E.R. talks:  Biodesign, AI, Automated Reasoning** — 5:30 PM – 7:30 PM @ The Hub, Stanford Research Park  3215 Porter Dr, Palo Alto, CA 94304 (free parking at 3165 Porter) · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/laser-talks-biodesign-ai-automated-reasoning)
+  - Date: 13 January 2027 at 5:30pm Location: The Hub at Stanford Research Park (3215 Porter Dr). Please park at 3165 Porter (free), end of the parking lot. The LASERs (Leonardo Art Science Evening Rendezvous) are an international program of evening gatherings that bring artists and…
 - **Global Studies Internship Program Information Session** — 6:00 PM @ Encina Commons, Room 123, 615 Crothers Way, Stanford, CA 94305 · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/global-studies-internship-program-information-session-7973)
   - Come hear from Stanford Global Studies staff and former internship program participants about the Stanford Global Studies Internship Program. Refreshments will be provided! Applications open in early January 2027 and close in late January/early February 2027. About the Global St…
@@ -1360,6 +1390,9 @@ _Generated 2026-12-15 00:22 PST_
 - **United States Army Promotion Ceremony: Rodriguez, Winston, & Nguyen** — 3:30 PM @ WELCOMING PAVILION TRAITEL BUILDING, HOOVER INSTITUTION, 435 Lasuen Mall, Stanford, CA 94305 · _Unknown_
   - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/united-states-army-promotion-ceremony-rodriguez-winston-nguyen)
   - Please join us in celebrating Erick Rodriguez, Zoe Winston, and Ben Nguyen as they are promoted to the rank of First Lieutenant in the United States Army. Event Details: Date: Thursday, January 14, 2027 Time: 3:30 PM – 4:30 PM Location: Welcoming Pavilion, Traitel Building (Hoov…
+- **A Fireside Chat with His Excellency Prof. Yodchanan Wongsawat: Protecting the Mekong Through Responsible Mining and Mineral Traceability** — 4:00 PM – 5:30 PM @ Encina Hall, Room Philippines Conference Room, 3rd Floor, 616 Jane Stanford Way, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/a-fireside-chat-with-his-excellency-prof-yodchanan-wongsawat-protecting-the-mekong-through-responsible-mining-and-mineral-traceability-1799)
+  - Join us for a frank conversation with Thailand's Deputy Prime Minister and Minister of Higher Education, Science, Research and Innovation about a shared river, the global race for critical minerals, and who is responsible when environmental pollution crosses borders. The Southea…
 - **Tour Denning House, home to Knight-Hennessy Scholars** — 4:00 PM – 4:30 PM @ Denning House, 580 Lomita Dr, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/tour-denning-house-home-to-knight-hennessy-scholars-7347)
   - Join a free tour of Denning House and explore its treehouse-inspired architecture and art collection. Built in 2018 specifically to house Knight-Hennessy Scholars, Denning House provides an inspiring venue for scholars, staff, and visitors, and a magnificent setting for art. A g…

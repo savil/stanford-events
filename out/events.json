@@ -1,233 +1,5 @@
 [
   {
-    "id": "d886c1e9d8387466",
-    "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
-    "start": "2026-12-16T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/neurocrine",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD) If your current antidepressant medication(s) is/are not adequately improving symptoms of your MDD, you may be eligible for the AMPA PROGRAM. This program is researching an investigational drug to see if it is…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "07118c57e572875a",
-    "title": "Solid Pictures: Photosculpture and the Making of Modern Likeness",
-    "start": "2026-12-16T00:00:00-08:00",
-    "end": null,
-    "location": "Cantor Arts Center, Room Pigott Family Gallery, 328 Lomita Drive, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Before 3D printing, there was photosculpture. Curated by Patrick R. Crowley, Associate Curator of European Art, Solid Pictures is the first major exhibition to explore these largely overlooked objects first conceived in 1859 by the twenty-nine-year-old French artist and inventor…",
-    "audience": "unknown"
-  },
-  {
-    "id": "fd861fa40bbca30f",
-    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
-    "start": "2026-12-16T00:00:00-08:00",
-    "end": null,
-    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "9b67f80bf5da277d",
-    "title": "Financial Counseling with Fidelity (Main Campus, Huang Bldg, Room B019) (By Appointment Only)",
-    "start": "2026-12-16T08:00:00-08:00",
-    "end": "2026-12-16T17:00:00-08:00",
-    "location": "Jen-Hsun Huang Building (School of Engineering), Room B019, 475 Via Ortega, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/copy-of-financial-counseling-with-fidelity-main-campus-huang-bldg-room-b019-by-appointment-only-2570",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "964bf4c4559d4afd",
-    "title": "Financial Counseling with Fidelity (Virtual Only)",
-    "start": "2026-12-16T08:00:00-08:00",
-    "end": "2026-12-16T17:00:00-08:00",
-    "location": null,
-    "url": "https://events.stanford.edu/event/financial-counseling-with-fidelity-virtual-only-1847",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "2e12a31977973399",
-    "title": "Intramural Sports Registration Opens",
-    "start": "2026-12-16T09:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/intramural-sports-registration-opens",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Ready for some friendly competition? Intramural Sports registration opens December 16 at 9 AM! Whether you're looking to compete, stay active, or connect with new people, Intramural Sports offers a great way to get involved and have fun. Gather your friends, create a team, and g…",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "829d3f26fc538b7a",
-    "title": "Walk the Labyrinth at MemChu",
-    "start": "2026-12-16T09:00:00-08:00",
-    "end": "2026-12-16T16:00:00-08:00",
-    "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/walk-the-labyrinth-at-memchu",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "The labyrinth is an ancient pattern found in many cultures around the world. Labyrinth designs were found on poetry, tables, and tiles that date back as far as 5000 years. The looping, spiraling walking path rolled out onto the Stanford Memorial Church chancel every week is base…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "d9dba23a1e5c16ca",
-    "title": "A Vision of Paris: The Roxane Debuisson Collection at Stanford",
-    "start": "2026-12-16T10:00:00-08:00",
-    "end": "2026-12-16T18:00:00-08:00",
-    "location": "Green Library, Bing Wing, 459 Lasuen Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "a8e409eff2bf5bf2",
-    "title": "International Spouse Coffee ☕️",
-    "start": "2026-12-16T10:30:00-08:00",
-    "end": "2026-12-16T12:00:00-08:00",
-    "location": "Bechtel International Center, Room Assembly room, 584 Capistrano Way, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/international-spouse-coffee-6560",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "You are welcome to join our International Spouse Coffee anytime from 10:30 a.m. to noon enjoying coffee, cookies & great conversations. The Coffee events are ideal opportunities to make new friends & learn more about Bechtel’s programs, classes & workshops, the Stanford campus,…",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "b4e75ad706014cb5",
-    "title": "Fireside Chat with Anne Wojcicki",
-    "start": "2026-12-16T12:00:00-08:00",
-    "end": "2026-12-16T13:00:00-08:00",
-    "location": "Assembly Hall",
-    "url": "https://events.stanford.edu/event/fireside-chat-with-anne-wojcicki-7984",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford Department of Medicine would like to invite all Stanford community members to attend this instance of the Medicine Grand Rounds (MGR) series, which will feature Anne Wojcicki, a pioneering force in consumer genomics and personalized medicine who co-founded 23andMe to de…",
-    "audience": "unknown"
-  },
-  {
-    "id": "70d6ee10d204cea8",
-    "title": "GSE Colloquium Series in Social Sciences/Humanities of Education in a Rapidly Changing World - Christina Ciocca Eller",
-    "start": "2026-12-16T12:00:00-08:00",
-    "end": "2026-12-16T13:00:00-08:00",
-    "location": "ANKO Auditorium (109)",
-    "url": "https://ed.stanford.edu/events/gse-colloquium-series-social-scienceshumanities-education-rapidly-changing-world-christina",
-    "source_name": "Stanford GSE",
-    "source_url": "https://ed.stanford.edu/events",
-    "description": "College for All, Degrees for Some: From Consequences to a National Path Forward For decades, U.S. higher education decision makers—policymakers, administrators, and scholars—have championed increased college attendance and attainment. Yet these same decision makers have not deve…",
-    "audience": "unknown"
-  },
-  {
-    "id": "e393b7bc2d357cba",
-    "title": "L.A.S.E.R.: A conversation about poet Fernando Pessoa",
-    "start": "2026-12-16T12:00:00-08:00",
-    "end": "2026-12-16T14:00:00-08:00",
-    "location": null,
-    "url": "https://events.stanford.edu/event/laser-a-conversation-about-poet-fernando-pessoa-2339",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Register here: https://stanford.zoom.us/webinar/register/WN_7lJ8n_2MSmmUPzyjngS5pg#/registration The LASERs (Leonardo Art Science Evening Rendezvous) are an international program of evening gatherings that bring artists and scientists together for informal presentations and conv…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "0031728a25f60cf0",
-    "title": "Mental Health Technology + Innovation Hubinar: Q&A with Psychiatry Grand Rounds speaker, Kimberly Van Orden, PhD",
-    "start": "2026-12-16T12:00:00-08:00",
-    "end": "2026-12-16T13:00:00-08:00",
-    "location": null,
-    "url": "https://events.stanford.edu/event/vanorden",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "The Tech Hub is delighted to welcome Stanford Psychiatry Grand Rounds speaker, Dr. Kimberly Van Orden , PhD, of University of Rochester Medicine to join us for an informal Q&A session on December 16th, 12-1pm PT. This discussion will expand upon themes covered in her Grand Round…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "94570774773e1fd8",
-    "title": "Winter 2027 Canvas Overview Sessions",
-    "start": "2026-12-16T12:00:00-08:00",
-    "end": "2026-12-16T13:00:00-08:00",
-    "location": null,
-    "url": "https://events.stanford.edu/event/winter-26-27-canvas-overview-sessions",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Need help setting up your Canvas course or have questions about Canvas? We are offering Canvas sessions via Zoom. *Must access Zoom and authenticate utilizing your Stanford email account. Passcode: 808259 Meeting ID: 918 5587 6221 Basic Canvas Overview: Tuesday, December 15th @1…",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "aee6e8e80a519a62",
-    "title": "Lunchtime Recitals & Communi-Tea",
-    "start": "2026-12-16T12:15:00-08:00",
-    "end": "2026-12-16T13:15:00-08:00",
-    "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/lunchtime-recitals-communi-tea-2247",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Enjoy lunchtime organ music in the glowing acoustic of Memorial Church. University Organist Robert Huw Morgan will perform brief recitals, followed by light refreshments in the Round Room! These free events are open to the public. 12:15 - 12:45 pm | Concert 12:45 - 1:15 pm | Tea…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "c050c43c6ba9d334",
-    "title": "Electric Contrasts: the Art of the Detail",
-    "start": "2026-12-16T13:00:00-08:00",
-    "end": "2026-12-16T17:00:00-08:00",
-    "location": "McMurtry Building, Room Bowes Art & Architecture Library, 2nd floor. Visitors: Please call 650-723-3408 for building/elevator access., 355 Roth Way, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/electric-contrasts-the-art-of-the-detail-7315",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Electric Contrasts: The Art of the Detail brings together photobooks and magazines to show how the revolution of photography in the late 19th and early 20th century changed the history of art. Electric Contrasts takes Kenneth Clark’s landmark 1938 book One Hundred Details from P…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "1bb34f2c79ee20b5",
-    "title": "Emergent Properties: Decennial Reflections on Collections",
-    "start": "2026-12-16T13:00:00-08:00",
-    "end": "2026-12-16T16:00:00-08:00",
-    "location": "David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/emergent-properties",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "In 2026 the David Rumsey Map Center celebrates its tenth year—a moment to reflect on how the Center has added value to scholarship on campus and around the world. Our collections are vast and not bounded by geography, spanning the 15th century to the present. Yet over the last d…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "05ed503481f287ec",
-    "title": "Green Library Book Display: Family Sagas",
-    "start": "2026-12-16T15:00:00-08:00",
-    "end": null,
-    "location": "Hohbach Hall, 557 Escondido Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/green-library-book-display-family-sagas",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Green Library's latest book display features books and stories about family sagas. All books are available to check out.",
-    "audience": "stanford_only"
-  },
-  {
-    "id": "9fed7bcf7a591d59",
-    "title": "Los Angeles Alumni Holiday Gathering",
-    "start": "2026-12-16T18:00:00-08:00",
-    "end": "2026-12-16T21:00:00-08:00",
-    "location": "Offsite/Private Location",
-    "url": "https://law.stanford.edu/event/los-angeles-alumni-holiday-gathering/",
-    "source_name": "Stanford Law",
-    "source_url": "https://law.stanford.edu/events/",
-    "description": "The Stanford Law School Los Angeles Alumni Community warmly invites you to join us for a festive evening of holiday cheer, good company, and giving back! Enjoy a spread of food and drinks on us while catching up with old friends, making new connections, and spreading a little ho…",
-    "audience": "unknown"
-  },
-  {
     "id": "120c9fd213debd24",
     "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
     "start": "2026-12-17T00:00:00-08:00",
@@ -2916,6 +2688,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "30de0f6bb53f398d",
+    "title": "KIPAC Seminar",
+    "start": "2027-01-04T11:00:00-08:00",
+    "end": "2027-01-04T12:00:00-08:00",
+    "location": "Campus, Varian 206",
+    "url": "https://kipac.stanford.edu/events/kipac-seminar/kipac-seminar-1",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
     "id": "1a3e121f203e50c4",
     "title": "Patty Chang: surfacing",
     "start": "2027-01-04T11:00:00-08:00",
@@ -3000,6 +2784,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "bb18c00b72926b33",
+    "title": "KIPAC Tea Talk: All Talk Committees",
+    "start": "2027-01-05T10:40:00-08:00",
+    "end": "2027-01-05T11:30:00-08:00",
+    "location": "Campus, PAB 102/103",
+    "url": "https://kipac.stanford.edu/events/kipac-tea-talk/kipac-tea-talk-all-talk-committees",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": "What's ahead for Winter 2027.",
+    "audience": "stanford_only"
+  },
+  {
     "id": "8c8855eae2fa7a17",
     "title": "Carlos Alonso Nugent, Imagined Environments: The Making of the Borderlands",
     "start": "2027-01-05T12:00:00-08:00",
@@ -3048,6 +2844,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "058dc5beccf2e7ee",
+    "title": "Catherine Wolfram, Yale — Title to come",
+    "start": "2027-01-05T16:00:00-08:00",
+    "end": "2027-01-05T16:00:00-08:00",
+    "location": "CoDa E160",
+    "url": "https://statistics.stanford.edu/events/title-come",
+    "source_name": "Statistics",
+    "source_url": "https://statistics.stanford.edu/events/statistics-seminar",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
     "id": "6fcd55d60d7b5d4c",
     "title": "Alcoholics Anonymous Tuesday Meeting",
     "start": "2027-01-05T17:30:00-08:00",
@@ -3058,6 +2866,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Weekly Tuesday Alcoholics Anonymous Meeting on campus at Rogers House.",
     "audience": "stanford_only"
+  },
+  {
+    "id": "4d96a488cd9498e4",
+    "title": "Go Ready to Go Pro! Preparing to Score Awesome Positions in Energy and More",
+    "start": "2027-01-05T18:00:00-08:00",
+    "end": "2027-01-05T19:20:00-08:00",
+    "location": "Elliot Program Center, 589 Governor's Ave, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/go-ready-to-go-pro-preparing-to-score-awesome-positions-in-energy-and-more",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford offers more than 150 paid summer positions in energy across a host of contexts: research, policy, public interest advocacy, start-ups, and established companies. We’ll be exploring each of these in class over the next several weeks, so look ahead in this syllabus! Wheth…",
+    "audience": "open_to_public"
   },
   {
     "id": "aea151317d43561f",
@@ -3384,6 +3204,30 @@
     "audience": "open_to_public"
   },
   {
+    "id": "34741873b17a64c5",
+    "title": "LGBTQIA+ Conversations with Colleagues",
+    "start": "2027-01-07T10:00:00-08:00",
+    "end": "2027-01-07T10:50:00-08:00",
+    "location": null,
+    "url": "https://events.stanford.edu/event/lgbtqia-conversations-with-colleagues-7818",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "This is a queer and trans affirming discussion group for staff, faculty, and post-docs . The group aims to create a space where LGBTQIA+ community members can connect and talk about topics of interest, moments of excitement, and challenges they are facing. The group centers the…",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "8fc3aaff0b2a7ce0",
+    "title": "Support Group for Partners of Stanford Athletics Coaches, Staff, and Support Roles",
+    "start": "2027-01-07T10:00:00-08:00",
+    "end": "2027-01-07T11:30:00-08:00",
+    "location": null,
+    "url": "https://events.stanford.edu/event/support-group-for-partners-of-stanford-athletics-coaches-staff-and-support-roles-7075",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "The Faculty Staff Help Center offers this space for partners of Stanford Athletics coaches, staff, and support roles to connect, share, and find resources. Topics will include: Navigating being single or a single parent during the seasonCommunicating effectively during an unpred…",
+    "audience": "stanford_only"
+  },
+  {
     "id": "e5eaa09b739aace3",
     "title": "Earth Systems Coterm Application Drop-In Office Hours",
     "start": "2027-01-07T11:00:00-08:00",
@@ -3502,6 +3346,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "In 2026 the David Rumsey Map Center celebrates its tenth year—a moment to reflect on how the Center has added value to scholarship on campus and around the world. Our collections are vast and not bounded by geography, spanning the 15th century to the present. Yet over the last d…",
     "audience": "open_to_public"
+  },
+  {
+    "id": "68e3d8c1ac02afdd",
+    "title": "PTO (Patio Time, Obviously)",
+    "start": "2027-01-07T17:00:00-08:00",
+    "end": "2027-01-07T20:00:00-08:00",
+    "location": "PAB Patio",
+    "url": "https://kipac.stanford.edu/events/other/pto-patio-time-obviously-10",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": "Join your colleagues on the PAB Patio for an elevated selection of wines, non-alcoholic beverages, and snacks. All members of KIPAC and their guests are welcome! Wine selection curated by the Postdoc Wine Club.",
+    "audience": "stanford_only"
   },
   {
     "id": "2593c724d02ae251",
@@ -3646,6 +3502,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…",
     "audience": "open_to_public"
+  },
+  {
+    "id": "999b7ac2b5747c1c",
+    "title": "KIPAC Tea Talk: The Drivers of the Decline in Supermassive Black Hole Growth at z < 2",
+    "start": "2027-01-08T10:40:00-08:00",
+    "end": "2027-01-08T11:30:00-08:00",
+    "location": "SLAC, Kavli 3rd Floor Conf. Rm.",
+    "url": "https://kipac.stanford.edu/events/kipac-tea-talk/kipac-tea-talk-drivers-decline-supermassive-black-hole-growth-z-2",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": "Abstract: It is well established that cosmic supermassive black hole (SMBH) growth peaks at z ≈1.5–2, followed by a strong decline of ≈1–1.5dex toward the present day, with the comoving number density of higher-luminosity active galactic nuclei (AGNs) peaking at higher redshift…",
+    "audience": "stanford_only"
   },
   {
     "id": "1772efb66792313c",
@@ -4212,6 +4080,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "6006d72a51c52ec2",
+    "title": "KIPAC Seminar",
+    "start": "2027-01-11T11:00:00-08:00",
+    "end": "2027-01-11T12:00:00-08:00",
+    "location": "Campus, Varian 206",
+    "url": "https://kipac.stanford.edu/events/kipac-seminar/kipac-seminar-2",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
     "id": "c4b463185e1a9e12",
     "title": "Patty Chang: surfacing",
     "start": "2027-01-11T11:00:00-08:00",
@@ -4395,6 +4275,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "a8129a21e0b7838f",
+    "title": "KIPAC Tea Talk: HydroX: Signal production in an ethane-doped liquid xenon time projection chamber for light dark matter detection",
+    "start": "2027-01-12T10:40:00-08:00",
+    "end": "2027-01-12T11:30:00-08:00",
+    "location": "Campus, PAB 102/103",
+    "url": "https://kipac.stanford.edu/events/kipac-tea-talk/kipac-tea-talk-hydrox-signal-production-ethane-doped-liquid-xenon-time",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": "Abstract: HydroX is a novel detector technology proposed to extend the sensitivity of liquid xenon (LXe) time projection chambers (TPCs) to sub-GeV dark matter by using hydrogen as a dopant to provide more favorable energy transfer from incident particles. Recently, there has be…",
+    "audience": "stanford_only"
+  },
+  {
     "id": "9c61efcd3cf35045",
     "title": "China’s Command Revolution: Reforms, Adaptations, and Emerging Innovations | Elsa Kania",
     "start": "2027-01-12T12:00:00-08:00",
@@ -4447,6 +4339,18 @@
     "also_sources": [
       "Stanford GSE"
     ]
+  },
+  {
+    "id": "16b56c6925b3c6f0",
+    "title": "Democracy and Disagreement: Fertility with Dean Spears and Amanda Stevenson",
+    "start": "2027-01-12T15:00:00-08:00",
+    "end": "2027-01-12T16:50:00-08:00",
+    "location": "GSB Knight - Arbuckle / Cemex, 641 Knight Way, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-democracy-and-disagreement-campaign-finance-with-burt-neuborne-and-eugene-voloch",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Dean Spears, associate professor of economics at the University of Texas at Austin, and Amanda Stevenson, assistant professor of sociology at the University of Colorado Boulder, discuss global population stabilization. Deep disagreement pervades our democracy, from arguments ove…",
+    "audience": "open_to_public"
   },
   {
     "id": "4fab315827ba7250",
@@ -4507,6 +4411,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Weekly Tuesday Alcoholics Anonymous Meeting on campus at Rogers House.",
     "audience": "stanford_only"
+  },
+  {
+    "id": "d44df7247c6e5bed",
+    "title": "Energy Policy-Making in the Western US with Shultz Energy Fellowships",
+    "start": "2027-01-12T18:00:00-08:00",
+    "end": "2027-01-12T19:20:00-08:00",
+    "location": "Roble Hall Theater, 375 Santa Teresa St, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/energy-policy-making-in-the-western-us-with-shultz-energy-fellowships",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Regional-, state-, and city-level authorities govern the speed and extent of energy transitions in the U.S. At Stanford, Shultz Energy Fellowships offer outstanding summer positions working on energy and climate policy in the western States. In this session, we’ll hear about the…",
+    "audience": "open_to_public"
   },
   {
     "id": "205ca73ae550bf00",
@@ -4618,6 +4534,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "You are welcome to join our International Spouse Coffee anytime from 10:30 a.m. to noon enjoying coffee, cookies & great conversations. The Coffee events are ideal opportunities to make new friends & learn more about Bechtel’s programs, classes & workshops, the Stanford campus,…",
     "audience": "stanford_only"
+  },
+  {
+    "id": "2684cd67feafd7c2",
+    "title": "Sergey Bravyi [IBM]",
+    "start": "2027-01-13T11:30:00-08:00",
+    "end": "2027-01-13T13:00:00-08:00",
+    "location": "PAB 102/103, 452 Lomita Mall, Stanford",
+    "url": "https://qfarm.stanford.edu/events/q-farm-seminars/sergey-bravyi-ibm",
+    "source_name": "Q-FARM",
+    "source_url": "https://qfarm.stanford.edu/events",
+    "description": "Notes: Main talk will begin @ 11:30 am in PAB 102/103 Boxed lunch will available for attendees @ 12:30 pm in PAB 102/103 Video Recordings once Speaker approved, will be available on our youtube channel On-site seminar attendance is limited to Stanford students, faculty, staff, a…",
+    "audience": "open_to_public"
   },
   {
     "id": "b77257f3481891d1",
@@ -4944,6 +4872,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "f5c5708b180b3311",
+    "title": "Astrophysics Colloquium: Gravitational wave cosmology",
+    "start": "2027-01-14T11:00:00-08:00",
+    "end": "2027-01-14T12:00:00-08:00",
+    "location": "Campus, PAB 102/103",
+    "url": "https://kipac.stanford.edu/events/astrophysics-colloquium/astrophysics-colloquium-gravitational-wave-cosmology",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
     "id": "06fda87ed1c9badb",
     "title": "In Focus: Asian American Art from the Collection",
     "start": "2027-01-14T11:00:00-08:00",
@@ -4966,6 +4906,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…",
     "audience": "open_to_public"
+  },
+  {
+    "id": "a3fbd731d9da8605",
+    "title": "Black Mental Wellness Group",
+    "start": "2027-01-14T12:00:00-08:00",
+    "end": "2027-01-14T13:30:00-08:00",
+    "location": null,
+    "url": "https://events.stanford.edu/event/black-mental-wellness-group-8252",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Co-sponsored with the Black Staff Alliance The Black Staff Alliance and the Faculty Staff Help Center extend the theme of wellness throughout the year with the offering of monthly, mental wellness drop-in groups that center the experiences of faculty, staff, retirees, and postdo…",
+    "audience": "stanford_only"
   },
   {
     "id": "cfd64a06f4859143",
@@ -5163,6 +5115,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "5c0cf36192ecbece",
+    "title": "PTO (Patio Time, Obviously)",
+    "start": "2027-01-14T17:00:00-08:00",
+    "end": "2027-01-14T20:00:00-08:00",
+    "location": "PAB Patio",
+    "url": "https://kipac.stanford.edu/events/other/pto-patio-time-obviously-11",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": "Join your colleagues on the PAB Patio for an elevated selection of wines, non-alcoholic beverages, and snacks. All members of KIPAC and their guests are welcome! Wine selection curated by the Postdoc Wine Club.",
+    "audience": "stanford_only"
+  },
+  {
     "id": "97bb529d3d187ee0",
     "title": "The Past, Present, and Future of Russia’s Energy Weapon",
     "start": "2027-01-14T18:00:00-08:00",
@@ -5329,6 +5293,18 @@
     "source_url": "https://events.stanford.edu/",
     "description": "Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…",
     "audience": "open_to_public"
+  },
+  {
+    "id": "f7d50653907fe65e",
+    "title": "KIPAC Tea Talk: Vis Lab Grand Re-Opening!",
+    "start": "2027-01-15T10:40:00-08:00",
+    "end": "2027-01-15T11:30:00-08:00",
+    "location": "SLAC, Kavli 3rd Floor Conf. Rm.",
+    "url": "https://kipac.stanford.edu/events/kipac-tea-talk/kipac-tea-talk-vis-lab-grand-re-opening",
+    "source_name": "KIPAC",
+    "source_url": "https://kipac.stanford.edu/events/upcoming-events",
+    "description": null,
+    "audience": "stanford_only"
   },
   {
     "id": "bf0178fabfdc48ec",
@@ -5517,6 +5493,174 @@
     "end": null,
     "location": "The Studio",
     "url": "https://live.stanford.edu/events/26-27season/studio/hysterical-nick-thune/",
+    "source_name": "Stanford Live",
+    "source_url": "https://live.stanford.edu/events/calendar",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
+    "id": "48593a8c90cdc98d",
+    "title": "California Current: Art and Histories from the Bay Area",
+    "start": "2027-01-16T00:00:00-08:00",
+    "end": "2027-01-16T18:00:00-08:00",
+    "location": "Room Freidenrich Family Gallery",
+    "url": "https://events.stanford.edu/event/california-current-art-and-histories-from-the-bay-area-6587",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "How does a community stay rooted in a region that’s constantly changing? California Current invites you to consider this question and others through its more than 60 works — many on view for the first time — that explore the interplay between Bay Area history, art, and artists o…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "e94378f96aa9616c",
+    "title": "JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford",
+    "start": "2027-01-16T00:00:00-08:00",
+    "end": null,
+    "location": "Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "8f6e4b5cc4320a6e",
+    "title": "Solid Pictures: Photosculpture and the Making of Modern Likeness",
+    "start": "2027-01-16T00:00:00-08:00",
+    "end": null,
+    "location": "Cantor Arts Center, Room Pigott Family Gallery, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Before 3D printing, there was photosculpture. Curated by Patrick R. Crowley, Associate Curator of European Art, Solid Pictures is the first major exhibition to explore these largely overlooked objects first conceived in 1859 by the twenty-nine-year-old French artist and inventor…",
+    "audience": "unknown"
+  },
+  {
+    "id": "da92de0a4a920077",
+    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
+    "start": "2027-01-16T00:00:00-08:00",
+    "end": null,
+    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "141a104578aff363",
+    "title": "Alcoholics Anonymous Sunday Meeting",
+    "start": "2027-01-16T09:00:00-08:00",
+    "end": "2027-01-16T10:00:00-08:00",
+    "location": "Rogers House, Room 102, 581 Capistrano Way",
+    "url": "https://events.stanford.edu/event/alcoholics-anonymous-meeting",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Weekly Sunday Alcoholics Anonymous Meeting on campus at Rogers House.",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "c7a319d98f04c90a",
+    "title": "A Vision of Paris: The Roxane Debuisson Collection at Stanford",
+    "start": "2027-01-16T10:00:00-08:00",
+    "end": "2027-01-16T18:00:00-08:00",
+    "location": "Green Library, Bing Wing, 459 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "76abd21b915e3c87",
+    "title": "In Focus: Asian American Art from the Collection",
+    "start": "2027-01-16T10:00:00-08:00",
+    "end": "2027-01-16T17:00:00-08:00",
+    "location": "Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "314e0740753e0721",
+    "title": "Patty Chang: surfacing",
+    "start": "2027-01-16T11:00:00-08:00",
+    "end": "2027-01-16T17:00:00-08:00",
+    "location": "Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/patty-chang-surfacing",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "a01f014f2de8e307",
+    "title": "Public Tour |  Auguste Rodin",
+    "start": "2027-01-16T11:30:00-08:00",
+    "end": "2027-01-16T12:30:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-cancelled-public-tour-auguste-rodin-565",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Join us for a tour of our indoor and outdoor Rodin Sculptures! Our collection spans three galleries, an outdoor sculpture garden, and features nearly 100 Rodin sculptures essential to telling his story and representing his groundbreaking engagement with the body. IMAGE: Auguste…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "f04795358a85ff12",
+    "title": "Approaches to Modern Fingerstyle Guitar",
+    "start": "2027-01-16T13:00:00-08:00",
+    "end": null,
+    "location": "The Studio",
+    "url": "https://live.stanford.edu/education-and-engagement/on-campus-and-in-the-community/2026-2027-season/approaches-to-modern-fingerstyle-guitar/",
+    "source_name": "Stanford Live",
+    "source_url": "https://live.stanford.edu/events/calendar",
+    "description": "Don Ross, winner of the US National Fingerpick Guitar Championship, and Julie Malía, one of Europe’s premiere acoustic guitarists, lead a deep dive into acoustic fingerstyle. We’ll explore altered tunings, chord theory, ear training, right hand technique, and specialized techniq…",
+    "audience": "unknown"
+  },
+  {
+    "id": "829bceb086ceea20",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-16T13:00:00-08:00",
+    "end": "2027-01-16T14:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "88da5d575ea0752b",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-16T15:00:00-08:00",
+    "end": "2027-01-16T16:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "e35cf60e3ea61883",
+    "title": "Don Ross & Julie Malía",
+    "start": "2027-01-16T19:00:00-08:00",
+    "end": null,
+    "location": "The Studio",
+    "url": "https://live.stanford.edu/events/26-27season/studio/don-ross-and-julie-malia/",
+    "source_name": "Stanford Live",
+    "source_url": "https://live.stanford.edu/events/calendar",
+    "description": null,
+    "audience": "unknown"
+  },
+  {
+    "id": "0d9487ae9c2935f0",
+    "title": "Don Ross & Julie Malía",
+    "start": "2027-01-16T21:00:00-08:00",
+    "end": null,
+    "location": "The Studio",
+    "url": "https://live.stanford.edu/events/26-27season/studio/don-ross-and-julie-malia/",
     "source_name": "Stanford Live",
     "source_url": "https://live.stanford.edu/events/calendar",
     "description": null,

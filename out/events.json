@@ -1,65 +1,5 @@
 [
   {
-    "id": "224a1b87cebed5b6",
-    "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
-    "start": "2026-12-23T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/neurocrine",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD) If your current antidepressant medication(s) is/are not adequately improving symptoms of your MDD, you may be eligible for the AMPA PROGRAM. This program is researching an investigational drug to see if it is…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "ab62f112f8d3c239",
-    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
-    "start": "2026-12-23T00:00:00-08:00",
-    "end": null,
-    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "1faa4abbb2b91217",
-    "title": "Winter Closure",
-    "start": "2026-12-23T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/winter-closure-1137",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "The university is closed for winter closure.",
-    "audience": "unknown"
-  },
-  {
-    "id": "526bfae48c88a4ba",
-    "title": "Winter Closure; University closed",
-    "start": "2026-12-23T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/winter-closure-university-closed",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": null,
-    "audience": "open_to_public"
-  },
-  {
-    "id": "afc174d53cb41894",
-    "title": "Stanford Football Poinsettia Bowl Game",
-    "start": "2026-12-23T16:30:00-08:00",
-    "end": null,
-    "location": "Snapdragon Stadium, 2101 Stadium Way, San Diego, CA 92108",
-    "url": "https://events.stanford.edu/event/stanford-football-poinsettia-bowl-game",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford football is bowl-bound for the first time since 2018! Join the Cardinal at the Poinsettia Bowl in San Diego, CA on Wednesday, December 23 as it takes on Oregon State at Snapdragon Stadium. Get your tickets today and help us paint San Diego in Cardinal!",
-    "audience": "open_to_public"
-  },
-  {
     "id": "556b72358fc8b18a",
     "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
     "start": "2026-12-24T00:00:00-08:00",
@@ -6340,6 +6280,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "f5fd4bb26e820cdf",
+    "title": "OutLaw Lavender Ball Afterparty",
+    "start": "2027-01-22T00:00:00-08:00",
+    "end": "2027-01-23T23:59:59-08:00",
+    "location": "@ SLS: Russo Commons &#8211; Student Law Lounge, 559 Nathan Abbott Way, Stanford",
+    "url": "https://law.stanford.edu/event/outlaw-lavender-ball-afterparty/",
+    "source_name": "Stanford Law",
+    "source_url": "https://law.stanford.edu/events/",
+    "description": "Please join OutLaw for the Lavender Ball afterparty! Whether or not you attended Lavender Ball, we would love to see your shining face there. Come for snacks, drinks, and a good time. 21+.",
+    "audience": "unknown"
+  },
+  {
     "id": "88ca1904df0a235d",
     "title": "Paper Option (courses with paper options are explicitly noted in course description)",
     "start": "2027-01-22T00:00:00-08:00",
@@ -6701,5 +6653,191 @@
     "also_sources": [
       "Stanford Live"
     ]
+  },
+  {
+    "id": "fd0424f968d2ea6d",
+    "title": "California Current: Art and Histories from the Bay Area",
+    "start": "2027-01-23T00:00:00-08:00",
+    "end": "2027-01-23T18:00:00-08:00",
+    "location": "Room Freidenrich Family Gallery",
+    "url": "https://events.stanford.edu/event/california-current-art-and-histories-from-the-bay-area-6587",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "How does a community stay rooted in a region that’s constantly changing? California Current invites you to consider this question and others through its more than 60 works — many on view for the first time — that explore the interplay between Bay Area history, art, and artists o…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "5bd852af487e229a",
+    "title": "JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford",
+    "start": "2027-01-23T00:00:00-08:00",
+    "end": null,
+    "location": "Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "3498ee83a4f5ee19",
+    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
+    "start": "2027-01-23T00:00:00-08:00",
+    "end": null,
+    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "78c16978a6328c75",
+    "title": "Vasanta Panchami (Hindu)",
+    "start": "2027-01-23T00:00:00-08:00",
+    "end": "2027-01-23T23:59:59-08:00",
+    "location": null,
+    "url": "https://law.stanford.edu/event/vasanta-panchami/",
+    "source_name": "Stanford Law",
+    "source_url": "https://law.stanford.edu/events/",
+    "description": "Stanford has long supported faculty, students, and staff in observing religious holidays of significance to them. In the complex process of creating the academic calendar, religious holy days are but one of many considerations. The Office for Religious Life makes available to fa…",
+    "audience": "unknown"
+  },
+  {
+    "id": "a928950ffd261895",
+    "title": "Alcoholics Anonymous Sunday Meeting",
+    "start": "2027-01-23T09:00:00-08:00",
+    "end": "2027-01-23T10:00:00-08:00",
+    "location": "Rogers House, Room 102, 581 Capistrano Way",
+    "url": "https://events.stanford.edu/event/alcoholics-anonymous-meeting",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Weekly Sunday Alcoholics Anonymous Meeting on campus at Rogers House.",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "21dbb07ad941eb9f",
+    "title": "Careers in Science: Igniting Passion & Purpose FOR HIGH SCHOOL STUDENTS",
+    "start": "2027-01-23T09:30:00-08:00",
+    "end": "2027-01-23T16:00:00-08:00",
+    "location": "Stanford Hospital, Room Third Floor Assembly Hall, 300 Pasteur Dr , Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/careers-in-science-igniting-passion-purpose-for-high-school-students",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Join us IN PERSON or VIRTUALLY for a workshop where high school students can learn how current Stanford faculty, grad students and scientists pursued the career that they are passionate about! You'll get an exciting peek into the cutting-edge research being done by the sixty Pri…",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "d1136caeb20f27ff",
+    "title": "A Vision of Paris: The Roxane Debuisson Collection at Stanford",
+    "start": "2027-01-23T10:00:00-08:00",
+    "end": "2027-01-23T18:00:00-08:00",
+    "location": "Green Library, Bing Wing, 459 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "dba0d8215bcb9d35",
+    "title": "In Focus: Asian American Art from the Collection",
+    "start": "2027-01-23T10:00:00-08:00",
+    "end": "2027-01-23T17:00:00-08:00",
+    "location": "Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "b07510774da41e91",
+    "title": "Patty Chang: surfacing",
+    "start": "2027-01-23T11:00:00-08:00",
+    "end": "2027-01-23T17:00:00-08:00",
+    "location": "Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/patty-chang-surfacing",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "a5032682406bb120",
+    "title": "Public Tour |  Auguste Rodin",
+    "start": "2027-01-23T11:30:00-08:00",
+    "end": "2027-01-23T12:30:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-cancelled-public-tour-auguste-rodin-565",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Join us for a tour of our indoor and outdoor Rodin Sculptures! Our collection spans three galleries, an outdoor sculpture garden, and features nearly 100 Rodin sculptures essential to telling his story and representing his groundbreaking engagement with the body. IMAGE: Auguste…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "9ca1648f83ff1a47",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-23T13:00:00-08:00",
+    "end": "2027-01-23T14:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "287244d3e3b8d1ee",
+    "title": "Anastasia: The Musical",
+    "start": "2027-01-23T14:30:00-08:00",
+    "end": "2027-01-23T16:00:00-08:00",
+    "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/anastasia-win27-2",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Russia, 1927. Ten years after the Revolution toppled the Romanov family, a rumor lingers among the people that the youngest royal daughter, Anastasia, survived. We follow a young woman named Anya, who remembers almost nothing of her past, as she joins a quick-thinking con man an…",
+    "audience": "open_to_public",
+    "also_sources": [
+      "Stanford Live"
+    ]
+  },
+  {
+    "id": "4abde9050d38907c",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-23T15:00:00-08:00",
+    "end": "2027-01-23T16:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "8f2088ccba6bca98",
+    "title": "Anastasia: The Musical",
+    "start": "2027-01-23T19:30:00-08:00",
+    "end": "2027-01-23T21:00:00-08:00",
+    "location": "Dinkelspiel Auditorium, 471 Lagunita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/anastasia-win27-3",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Russia, 1927. Ten years after the Revolution toppled the Romanov family, a rumor lingers among the people that the youngest royal daughter, Anastasia, survived. We follow a young woman named Anya, who remembers almost nothing of her past, as she joins a quick-thinking con man an…",
+    "audience": "open_to_public",
+    "also_sources": [
+      "Stanford Live"
+    ]
+  },
+  {
+    "id": "e5bab36cafc5036c",
+    "title": "Charles Ferguson: Music for Three Fretted Instruments",
+    "start": "2027-01-23T19:30:00-08:00",
+    "end": "2027-01-23T21:00:00-08:00",
+    "location": "Braun Music Center, Room Campbell Recital Hall, 541 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/charles-ferguson-three-fretted-instruments",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford guitar faculty Charles Ferguson presents a special concert of music from Spanish Renaissance and German Baroque composers Valderrábano, Narváez, Mudarra, Milán, and Weiss, featuring three distinct instruments – vihuela, lute, and guitar. Admission Information Free admis…",
+    "audience": "open_to_public"
   }
 ]

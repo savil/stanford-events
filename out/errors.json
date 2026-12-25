@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "source": "localist",
+    "error": "HTTPError: 503 Server Error: Service Unavailable for url: https://events.stanford.edu/api/2/events?days=31&pp=100&page=1",
+    "traceback": "Traceback (most recent call last):\n  File \"/home/runner/work/stanford-events/stanford-events/stanford_events/__main__.py\", line 22, in _run_source\n    events = fn()\n             ^^^^\n  File \"/home/runner/work/stanford-events/stanford-events/stanford_events/__main__.py\", line 61, in <lambda>\n    _run_source(source.key, lambda src=source: src.fetch(args.days), errors)\n                                               ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/stanford-events/stanford-events/stanford_events/localist.py\", line 161, in fetch_events\n    raw_main = _fetch_pages(days=days + 1)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/stanford-events/stanford-events/stanford_events/localist.py\", line 141, in _fetch_pages\n    data = get(API_URL, params=params).json()\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/stanford-events/stanford-events/stanford_events/http_util.py\", line 42, in get\n    resp.raise_for_status()\nrequests.exceptions.HTTPError: 503 Server Error: Service Unavailable for url: https://events.stanford.edu/api/2/events?days=31&pp=100&page=1\n"
+  }
+]

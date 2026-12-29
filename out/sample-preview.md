@@ -1,38 +1,6 @@
 # Stanford events
 
-_Generated 2026-12-28 13:24 PST_
-
-## 2026-12-28 Monday
-
-- **A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)** — All day · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/neurocrine)
-  - A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD) If your current antidepressant medication(s) is/are not adequately improving symptoms of your MDD, you may be eligible for the AMPA PROGRAM. This program is researching an investigational drug to see if it is…
-- **California Current: Art and Histories from the Bay Area** — 12:00 AM – 6:00 PM @ Room Freidenrich Family Gallery · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/california-current-art-and-histories-from-the-bay-area-6587)
-  - How does a community stay rooted in a region that’s constantly changing? California Current invites you to consider this question and others through its more than 60 works — many on view for the first time — that explore the interplay between Bay Area history, art, and artists o…
-- **JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford** — All day @ Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford)
-  - Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…
-- **Solid Pictures: Photosculpture and the Making of Modern Likeness** — All day @ Cantor Arts Center, Room Pigott Family Gallery, 328 Lomita Drive, Stanford, CA 94305 · _Unknown_
-  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/solid-pictures-photosculpture-and-the-making-of-modern-likeness)
-  - Before 3D printing, there was photosculpture. Curated by Patrick R. Crowley, Associate Curator of European Art, Solid Pictures is the first major exhibition to explore these largely overlooked objects first conceived in 1859 by the twenty-nine-year-old French artist and inventor…
-- **Text Machines: Scarlet Thread of the Digital Order (1883-2026)** — All day @ Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026)
-  - Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…
-- **Winter Closure** — All day · _Unknown_
-  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/winter-closure-1137)
-  - The university is closed for winter closure.
-- **Winter Closure; University closed** — All day · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/winter-closure-university-closed)
-- **A Vision of Paris: The Roxane Debuisson Collection at Stanford** — 10:00 AM – 6:00 PM @ Green Library, Bing Wing, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/a-vision-of-paris-the-roxane-debuisson-collection-at-stanford)
-  - Stanford University Libraries presents A Vision of Paris: the Roxane Debuisson Collection at Stanford, on view in the Peterson Gallery and Munger Rotunda of the Cecil H. Green Library from September 22, 2026 to January 24, 2027. Roxane Debuisson (1927–2018) dedicated sixty years…
-- **In Focus: Asian American Art from the Collection** — 11:00 AM – 6:00 PM @ Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection)
-  - In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…
-- **Patty Chang: surfacing** — 11:00 AM – 5:00 PM @ Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/patty-chang-surfacing)
-  - Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…
+_Generated 2026-12-29 10:38 PST_
 
 ## 2026-12-29 Tuesday
 
@@ -593,6 +561,9 @@ _Generated 2026-12-28 13:24 PST_
 - **Public Tour | A Closer Look** — 3:00 PM – 4:00 PM @ Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/copy-of-public-tour-a-closer-look)
   - Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…
+- **PinkNoise Performs New Works by Stanford Graduate Composers** — 7:30 PM – 9:30 PM @ CCRMA Stage · _Public_
+  - source: CCRMA · audience: `open_to_public` · [link](https://ccrma.stanford.edu/events/pinknoise-performs-new-works-stanford-graduate-composers)
+  - PinkNoise is a New York-based chamber ensemble dedicated to musical improvisation and compositions in acoustic and electronic mediums.
 
 ## 2027-01-10 Sunday
 
@@ -1190,9 +1161,6 @@ _Generated 2026-12-28 13:24 PST_
 
 ## 2027-01-19 Tuesday
 
-- **Friends of Hopkins Lecture Series | Biological response to climate variability and change in Monterey Bay** — 12:00 AM – 7:00 PM @ Hopkins Marine Station, Room Boatworks Lecture Hall, 120 Ocean View Blvd Pacific Grove, CA 93950 · _Public_
-  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/friends-of-hopkins-lecture-series-biological-response-to-climate-variability-and-change-in-monterey-bay)
-  - Oceanographic measurements from ships, moorings, autonomous vehicles and satellites over 40 years are used to describe the scales of biological variability in Monterey Bay. Zoom Registration: Click Here In-Person Registration: Click Here
 - **Text Machines: Scarlet Thread of the Digital Order (1883-2026)** — All day @ Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026)
   - Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…
@@ -1252,6 +1220,9 @@ _Generated 2026-12-28 13:24 PST_
 - **Alcoholics Anonymous Tuesday Meeting** — 5:30 PM – 6:30 PM @ Rogers House, Room 102, 581 Capistrano Way · _Stanford only_
   - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/alcoholics-anonymous-meeting-4049)
   - Weekly Tuesday Alcoholics Anonymous Meeting on campus at Rogers House.
+- **Friends of Hopkins Lecture Series | Biological response to climate variability and change in Monterey Bay** — 6:00 PM – 7:00 PM @ Hopkins Marine Station, Room Boatworks Lecture Hall, 120 Ocean View Blvd Pacific Grove, CA 93950 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/friends-of-hopkins-lecture-series-biological-response-to-climate-variability-and-change-in-monterey-bay)
+  - Oceanographic measurements from ships, moorings, autonomous vehicles and satellites over 40 years are used to describe the scales of biological variability in Monterey Bay. Zoom Registration: Click Here In-Person Registration: Click Here
 - **Making Change: Summers in Energy Policy and Climate Action** — 6:00 PM – 7:20 PM @ Roble Hall, 374 Santa Teresa Street, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/making-change-summers-in-energy-policy-and-climate-action)
   - Featuring 2026 summer fellows in Partnerships for Climate Justice in the Bay (PCJ) as well as Schneider Sustainable Energy Fellowship: Schneider Sustainable Energy Fellows Transportation Electrification, by Kaden Nguyen, at Climate CabinetPartnerships for Climate Justice in the…
@@ -1837,3 +1808,91 @@ _Generated 2026-12-28 13:24 PST_
 - **Stegner Fellow Reading with Cheyenne Fletcher and Yi Jiang** — 6:30 PM – 8:00 PM @ Building 460, Margaret Jacks Hall, Room Terrace Room (Room 426), 450 Jane Stanford Way, Building 460, Stanford, CA 94305 · _Public_
   - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/copy-of-stegner-fellow-reading-with-daniel-lurie-and-katerina-ivanov-prado)
   - The Creative Writing Program is pleased to announce a reading with Stegner Fellows in Poetry and Fiction: Cheyenne Fletcher and Yi Jiang. This event is open to Stanford affiliates and the general public. Registration is encouraged but not required. Register here ____ Cheyenne C.…
+
+## 2027-01-28 Thursday
+
+- **California Current: Art and Histories from the Bay Area** — 12:00 AM – 6:00 PM @ Room Freidenrich Family Gallery · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/california-current-art-and-histories-from-the-bay-area-6587)
+  - How does a community stay rooted in a region that’s constantly changing? California Current invites you to consider this question and others through its more than 60 works — many on view for the first time — that explore the interplay between Bay Area history, art, and artists o…
+- **JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford** — All day @ Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford)
+  - Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…
+- **Text Machines: Scarlet Thread of the Digital Order (1883-2026)** — All day @ Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026)
+  - Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…
+- **Financial Counseling with Fidelity (Virtual Only)** — 8:00 AM – 5:00 PM · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/financial-counseling-with-fidelity-virtual-only-5714)
+  - Did you know that advisors from Fidelity Investments and TIAA provide free individual financial counseling on campus at your convenience? They can offer guidance on the best strategy to meet your retirement goals through Stanford's retirement savings plans. Contact Fidelity dire…
+- **(School of Medicine) Students of Color Support Group** — 8:30 AM – 9:30 AM · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/copy-of-school-of-medicine-students-of-color-support-group-2650)
+  - This 6-session support group, facilitated by a MHT clinician, offers a student-centered space to show up as you are, connect with peers, and build community. Together we’ll explore ways to navigate academic and professional stress, manage anxiety, reflect on identity-related exp…
+- **AI, Cyber Threats, and the Future of Global Security** — 10:00 AM – 11:00 AM · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/ai-cyber-threats-and-the-future-of-global-security)
+  - Anxiety about the increasing capabilities of AI systems has reached unprecedented levels in the past few months. Concerns about offensive cyber capabilities led the administration to suspend the deployment of an AI model for the first time. Powerful open models from China raise…
+- **Astrophysics Colloquium** — 11:00 AM – 12:00 PM @ Campus, PAB 102/103 · _Unknown_
+  - source: KIPAC · audience: `unknown` · [link](https://kipac.stanford.edu/events/astrophysics-colloquium/astrophysics-colloquium-8)
+- **In Focus: Asian American Art from the Collection** — 11:00 AM – 8:00 PM @ Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection)
+  - In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…
+- **Patty Chang: surfacing** — 11:00 AM – 5:00 PM @ Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/patty-chang-surfacing)
+  - Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…
+- **Finding Your Volunteer Fit: What Matters, What to Ask, and Where to Look** — 11:30 AM – 1:00 PM @ Gates Computer Science Building, Room 119, 353 Jane Stanford Way, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/finding-your-volunteer-fit-what-matters-what-to-ask-and-where-to-look)
+  - Looking to give back in the new year but not sure where to start? Join us for our upcoming DCP event, "Finding Your Volunteer Fit: What Matters, What to Ask, and Where to Look." Together, we'll explore how to identify meaningful volunteer opportunities that align with your inter…
+- **A Conversation with Tarek Mansour, Kalshi Co-founder and CEO** — 12:00 PM – 1:00 PM @ On Campus · _Unknown_
+  - source: Stanford GSB · audience: `unknown` · [link](https://www.gsb.stanford.edu/events/conversation-tarek-mansour-kalshi-co-founder-ceo)
+  - Prediction markets are reshaping decision-making in business and society. Join us for a conversation with one of the pioneers of this new and rapidly-growing space to explore its benefits and challenges. Registration information coming soon.
+- **Aidee Guzman, "People, power, and the (re)making of California’s agricultural landscapes," in conversation with Elliott White Jr.** — 12:00 PM – 1:15 PM @ Building 360, Room CCSRE Conference Room, Center for Comparative Studies in Race and Ethnicity (CCSRE), 450 Jane Stanford Way Building 360, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/aidee-guzman-people-power-and-the-remaking-of-californias-agricultural-landscapes-in-conversation-with-elliott-white-jr)
+  - Learn more about Professor Guzman's work in this 2026 research paper, "Constraints on crop diversification under drought: Multi-scale evidence from California’s San Joaquin Valley", and about her personal motivations in this 2023 essay for The Common, "A Cowboy on Eighteen Wheel…
+- **Bethany Lacina — Migration Politics in a Local's World** — 12:00 PM – 1:15 PM @ Virtual to Public. If prompted for a password, use: 123456 Only those with an active Stanford ID with access to E-008 Conference Room, Garden Leven, Encina Hall East, may attend in person. · _Public_
+  - source: Stanford Events (Localist) · also FSI · audience: `open_to_public` · [link](https://events.stanford.edu/event/bethany-lacina-migration-politics-in-a-locals-world)
+  - Do people have special rights in a place if they are one of the locals there? The belief that they do is common worldwide. Yet, entitlement to place has little role in most accounts of migration politics. Instead, migration politics commentary is a showdown between culture and e…
+- **Edward Chang - The Voice of a Single Neuron** — 12:00 PM – 12:00 PM @ Stanford Neurosciences Building, 290 Jane Stanford Way, Stanford, CA 94305 · _Unknown_
+  - source: Stanford Events (Localist) · also Wu Tsai Neurosciences · audience: `unknown` · [link](https://events.stanford.edu/event/edward-chang)
+  - Join the speaker for coffee, cookies, and conversation before the talk, starting at 11:45am. The Voice of a Single NeuronSpeech is the most complex behavior that humans perform routinely, yet we know little about how it is implemented at the level of single cells. In this lectur…
+- **Geophysics Seminar** — 12:00 PM – 1:00 PM @ Mitchell Earth Sciences, Room 350/372, 397 Panama Mall, Stanford, CA 94305 · _Unknown_
+  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/copy-of-geophysics-seminar-1589)
+  - More information forthcoming!
+- **Mindful Strategies for Managing Cravings and Triggers** — 12:00 PM – 1:00 PM · _Unknown_
+  - source: Stanford Events (Localist) · audience: `unknown` · [link](https://events.stanford.edu/event/mindful-strategies-for-managing-cravings-and-triggers)
+  - Fighting an urge can feel like a losing battle. But what if there is another way? Cravings, whether for a cigarette, a drink, or another habit you are working to change, tend to rise, crest, and pass, much like a wave. In this compassionate webinar, you will explore the idea of…
+- **ReMS - Alistair Boettiger, PhD "Genome folding and cell fate under the microscope" & William Greenleaf, PhD "Revealing the cis regulatory code of human development"** — 12:00 PM – 1:00 PM @ Munzer Auditorium, 279 Campus Drive W, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/rems-alistair-boettiger-phd-genome-folding-and-cell-fate-under-the-microscope-william-greenleaf-phd-revealing-the-cis-regulatory-code-of-human-development)
+  - ReMS - Alistair Boettiger, PhD "Genome folding and cell fate under the microscope" & William Greenleaf, PhD "Revealing the cis regulatory code of human development"
+- **AI Initiative Speaker Series – Inside Meta: Law and Policy at the AI Frontier with C.J. Mahoney, Meta** — 12:45 PM – 2:00 PM @ @ SLS: Room 270, Crown Quadrangle, 559 Nathan Abbott Way, Stanford · _Unknown_
+  - source: Stanford Law · audience: `unknown` · [link](https://law.stanford.edu/event/ai-initiative-speaker-series-3/)
+  - Join C.J. Mahoney, Chief Legal Officer at Meta, for a candid fireside conversation on the complex legal, regulatory, and policy challenges facing one of the world’s leading technology companies in the age of AI. Moderated by Professor Robert Bartlett. Lunch will be provided to r…
+- **Policy Lab Workshop | Using AI in Law and Policy Research** — 12:45 PM – 2:00 PM @ Zoom (virtual location) · _Unknown_
+  - source: Stanford Law · audience: `unknown` · [link](https://law.stanford.edu/event/policy-lab-workshop-using-ai-in-law-and-policy-research-2/)
+  - The Crown reference team advises on how to develop a methodology that deploys AI tools effectively. The workshop features the SLS AI Initiative, library resources, and invites you to drop-in training. Before integrating AI research, please consult with your faculty and policy cl…
+- **Emergent Properties: Decennial Reflections on Collections** — 1:00 PM – 5:00 PM @ David Rumsey Map Center (Green Library), 557 Escondido Mall, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/emergent-properties)
+  - In 2026 the David Rumsey Map Center celebrates its tenth year—a moment to reflect on how the Center has added value to scholarship on campus and around the world. Our collections are vast and not bounded by geography, spanning the 15th century to the present. Yet over the last d…
+- **STVP Studio: Talking to People - Interview Lab** — 1:00 PM – 4:00 PM @ Shriram Center for Bioengineering and Chemical Engineering - Room 262 - 443 Via Ortega, Stanford, CA 94305 · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/stvp-studio-talking-to-people-lab)
+  - AI can summarize a market. It can't sit across from a stranger and notice the pause before they answer or understand the nuance in how they respond. ​​Join us for the STVP Studio: Talking to People - Interview Lab! ​You can learn some of the most useful things sitting across fro…
+- **Wise Mind DBT-Informed Skills Group** — 3:00 PM – 4:30 PM · _Stanford only_
+  - source: Stanford Events (Localist) · audience: `stanford_only` · [link](https://events.stanford.edu/event/copy-of-wise-mind-dbt-informed-skills-group-5298)
+  - Emotions influence both our personal well-being and our relationships, while the quality of our relationships, in turn, shapes our emotional states. This virtual Dialectical Behavior Therapy (DBT) group is a quarter‑long, workshop‑style program focused on recognizing and navigat…
+- **Happy Hour** — 4:00 PM – 5:30 PM @ Patio behind Kali Kitchen, Neurosciences Building · _Unknown_
+  - source: Stanford Events (Localist) · also Wu Tsai Neurosciences · audience: `unknown` · [link](https://events.stanford.edu/event/pm-happy-hour)
+  - Join us for drinks (both alcoholic and not) and appetizers to close out the week and kick off the weekend. Bring your lab or come meet up with someone outside of it. Open to all Stanford affiliates.
+- **Anning Jing: "Borobudur and a Tantric Buddhist Maṇḍala Associated with Vajrabodhi (671–741)"** — 5:00 PM – 6:30 PM @ Lathrop Library, Room 224, 518 Memorial Way, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/anning-jing-borobudur-and-a-tantric-buddhist-maala-associated-with-vajrabodhi-671-741)
+  - Abstract: This talk reexamines Borobudur through the transmission of Esoteric Buddhist teachings associated with Indian Tantric Buddhist master Vajrabodhi (671–741). It argues that Vajrabodhi’s activities in Java and China, his transmission of Tantric teachings to Amoghavajra, a…
+- **PTO (Patio Time, Obviously)** — 5:00 PM – 8:00 PM @ PAB Patio · _Stanford only_
+  - source: KIPAC · audience: `stanford_only` · [link](https://kipac.stanford.edu/events/other/pto-patio-time-obviously-13)
+  - Join your colleagues on the PAB Patio for an elevated selection of wines, non-alcoholic beverages, and snacks. All members of KIPAC and their guests are welcome! Wine selection curated by the Postdoc Wine Club.
+- **Sunshine: A Book Talk with Dr. Bryant Lin** — 5:00 PM – 7:00 PM @ Humanities Center, Room Levinthal Room, 424 Santa Teresa Street, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/sunshine-a-book-talk-with-dr-bryant-lin)
+  - Join us to celebrate the release of Sunshine: An Exploration of Living When You are Dying, a memoir by Dr. Bryant Lin, Clinical Professor of Medicine at Stanford University. Dr. Bryant Lin’s book is a powerful exploration of life, medicine, and hope following his own diagnosis w…
+- **Claudia Hart: Techno-ethics and the Sociology of Simulation** — 5:30 PM – 7:00 PM @ McMurtry Building, Room Oshman Hall, 355 Roth Way, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/claudia-hart-techno-ethics-and-the-sociology-of-simulation)
+  - I was early into simulations - which isolated me because I found myself inside one of the most male-dominated spaces in contemporary culture: the world of simulation technologies. Its denizens were mostly ex-military, its technologies built to visualize war games. When I started…
+- **Mohammad H. Javaheri - Portfolio Review** — 5:30 PM – 7:30 PM @ CCRMA Stage · _Public_
+  - source: CCRMA · audience: `open_to_public` · [link](https://ccrma.stanford.edu/events/mohammad-h-javaheri-portfolio-review)
+- **Forms & Frequencies | Lucy Liyou: MR COBRA** — 6:00 PM – 7:30 PM @ Cantor Arts Center, Room Cantor Auditorium, 328 Lomita Drive, Stanford, CA 94305 · _Public_
+  - source: Stanford Events (Localist) · audience: `open_to_public` · [link](https://events.stanford.edu/event/forms-frequencies-lucy-liyou-mr-cobra)
+  - Doors at 6pm. Performance starts at 6:30pm. Cantor Arts Center presents Forms & Frequencies, a Thursday night music series featuring musicians and sound artists from the Bay Area and beyond. Join us on Thursday, January 28 for an evening of experimental music and performance art…

@@ -1,89 +1,5 @@
 [
   {
-    "id": "8ff7031ca9e5b8a0",
-    "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/neurocrine",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD) If your current antidepressant medication(s) is/are not adequately improving symptoms of your MDD, you may be eligible for the AMPA PROGRAM. This program is researching an investigational drug to see if it is…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "bb180bfd190c8185",
-    "title": "JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": "Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "dfb66715defcb7e2",
-    "title": "Solid Pictures: Photosculpture and the Making of Modern Likeness",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": "Cantor Arts Center, Room Pigott Family Gallery, 328 Lomita Drive, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/solid-pictures-photosculpture-and-the-making-of-modern-likeness",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Before 3D printing, there was photosculpture. Curated by Patrick R. Crowley, Associate Curator of European Art, Solid Pictures is the first major exhibition to explore these largely overlooked objects first conceived in 1859 by the twenty-nine-year-old French artist and inventor…",
-    "audience": "unknown"
-  },
-  {
-    "id": "7c7f896d6dd65aa4",
-    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
-    "audience": "open_to_public"
-  },
-  {
-    "id": "72667ee1c1d97ee2",
-    "title": "Winter Closure",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/winter-closure-1137",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "The university is closed for winter closure.",
-    "audience": "unknown"
-  },
-  {
-    "id": "1adf573121de6ccd",
-    "title": "Winter Closure; University closed",
-    "start": "2026-12-31T00:00:00-08:00",
-    "end": null,
-    "location": null,
-    "url": "https://events.stanford.edu/event/winter-closure-university-closed",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": null,
-    "audience": "open_to_public"
-  },
-  {
-    "id": "69a96985f48daff2",
-    "title": "In Focus: Asian American Art from the Collection",
-    "start": "2026-12-31T11:00:00-08:00",
-    "end": "2026-12-31T20:00:00-08:00",
-    "location": "Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305",
-    "url": "https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection",
-    "source_name": "Stanford Events (Localist)",
-    "source_url": "https://events.stanford.edu/",
-    "description": "In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…",
-    "audience": "open_to_public"
-  },
-  {
     "id": "30ba39d9644e90b3",
     "title": "A CLINICAL RESEARCH STUDY PROGRAM FOR MAJOR DEPRESSIVE DISORDER (MDD)",
     "start": "2027-01-01T00:00:00-08:00",
@@ -1752,6 +1668,18 @@
     "source_name": "Stanford Events (Localist)",
     "source_url": "https://events.stanford.edu/",
     "description": "Stanford Memorial Church is the physical heart of the campus, replete with stained glass windows, mosaics, and stone carvings. Free tours are led by trained docents who share a wealth of knowledge about the church. Tours are held every Friday* starting at 11 AM. Please meet in f…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "9e79841f378dbb88",
+    "title": "Pat Pataranutaporn — Superintelligence without Super Stupidity: Designing AI Systems for Human Flourishing",
+    "start": "2027-01-08T11:30:00-08:00",
+    "end": "2027-01-08T12:30:00-08:00",
+    "location": "Gates B3",
+    "url": "https://hci.stanford.edu/seminar/speaker.php?date=2027-01-08",
+    "source_name": "Stanford HCI Seminar",
+    "source_url": "https://hci.stanford.edu/seminar/",
+    "description": "Stanford HCI Seminar (CS547) · Pat Pataranutaporn Massachusetts Institute of Technology · Fridays 11:30am–12:30pm PT · Open to the public",
     "audience": "open_to_public"
   },
   {
@@ -3771,6 +3699,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "bfe5915b986c152e",
+    "title": "Yvonne Rogers — Opportunities and Challenges for AI-Supported Collaborative Work",
+    "start": "2027-01-15T11:30:00-08:00",
+    "end": "2027-01-15T12:30:00-08:00",
+    "location": "Gates B3",
+    "url": "https://hci.stanford.edu/seminar/speaker.php?date=2027-01-15",
+    "source_name": "Stanford HCI Seminar",
+    "source_url": "https://hci.stanford.edu/seminar/",
+    "description": "Stanford HCI Seminar (CS547) · Yvonne Rogers University College London · Fridays 11:30am–12:30pm PT · Open to the public",
+    "audience": "open_to_public"
+  },
+  {
     "id": "d423b72ab375a8a7",
     "title": "Aske Damtoft Poulsen (Lund University) \"The Anatomy of Counterfactual Thinking in Roman Historiography\"",
     "start": "2027-01-15T12:00:00-08:00",
@@ -5308,6 +5248,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "fc6a2dc1af78dc27",
+    "title": "Drupallers Drop-in Web Help (Temporarily) Suspended",
+    "start": "2027-01-21T15:00:00-08:00",
+    "end": "2027-01-21T17:00:00-08:00",
+    "location": null,
+    "url": "https://events.stanford.edu/event/drupallers-drop-in-web-help-2027",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Urgently seeking sponsorship of full SUNet ID for Sharon Krossa (skrossa) for Winter Quarter (or longer) 2027. Unfortunately, until such sponsorship is found, Drupallers Drop-in Web Help sessions must be suspended. If your department or lab is interested in sponsoring Sharon's S…",
+    "audience": "open_to_public"
+  },
+  {
     "id": "4378f74d5cc6563a",
     "title": "RAISE Doctoral Fellowship Zoom Info Session",
     "start": "2027-01-21T15:00:00-08:00",
@@ -5653,6 +5605,18 @@
     "source_name": "Stanford Events (Localist)",
     "source_url": "https://events.stanford.edu/",
     "description": "Stanford Memorial Church is the physical heart of the campus, replete with stained glass windows, mosaics, and stone carvings. Free tours are led by trained docents who share a wealth of knowledge about the church. Tours are held every Friday* starting at 11 AM. Please meet in f…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "bce4ee73b91a4a2c",
+    "title": "Emma Pierson — Interpretability for safety and scientific discovery",
+    "start": "2027-01-22T11:30:00-08:00",
+    "end": "2027-01-22T12:30:00-08:00",
+    "location": "Gates B3",
+    "url": "https://hci.stanford.edu/seminar/speaker.php?date=2027-01-22",
+    "source_name": "Stanford HCI Seminar",
+    "source_url": "https://hci.stanford.edu/seminar/",
+    "description": "Stanford HCI Seminar (CS547) · Emma Pierson University of California, Berkeley · Fridays 11:30am–12:30pm PT · Open to the public",
     "audience": "open_to_public"
   },
   {
@@ -7492,6 +7456,18 @@
     "audience": "open_to_public"
   },
   {
+    "id": "44a724f29b20f5a7",
+    "title": "Sherry Tongshuang Wu — The Human Side of AI Autonomy",
+    "start": "2027-01-29T11:30:00-08:00",
+    "end": "2027-01-29T12:30:00-08:00",
+    "location": "Gates B3",
+    "url": "https://hci.stanford.edu/seminar/speaker.php?date=2027-01-29",
+    "source_name": "Stanford HCI Seminar",
+    "source_url": "https://hci.stanford.edu/seminar/",
+    "description": "Stanford HCI Seminar (CS547) · Sherry Tongshuang Wu Carnegie Mellon University · Fridays 11:30am–12:30pm PT · Open to the public",
+    "audience": "open_to_public"
+  },
+  {
     "id": "59fd682dc7479eb0",
     "title": "Meditation Toolkit",
     "start": "2027-01-29T12:00:00-08:00",
@@ -7801,6 +7777,138 @@
     "source_name": "Stanford Events (Localist)",
     "source_url": "https://events.stanford.edu/",
     "description": "Students from Benjamin Liupaogo's voice studio are featured in this evening recital performing a wide range of musical selections. Admission Information Free admission",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "a7e0448160d3d35c",
+    "title": "California Current: Art and Histories from the Bay Area",
+    "start": "2027-01-31T00:00:00-08:00",
+    "end": "2027-01-31T18:00:00-08:00",
+    "location": "Room Freidenrich Family Gallery",
+    "url": "https://events.stanford.edu/event/california-current-art-and-histories-from-the-bay-area-6587",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "How does a community stay rooted in a region that’s constantly changing? California Current invites you to consider this question and others through its more than 60 works — many on view for the first time — that explore the interplay between Bay Area history, art, and artists o…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "1e6818d14b1f8679",
+    "title": "JANE! An intimate exploration of Gilded Age excess  and the enigmatic life and death of Jane Stanford",
+    "start": "2027-01-31T00:00:00-08:00",
+    "end": null,
+    "location": "Cantor Arts Center, Room Stanford Family Rooms, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/jane-an-intimate-exploration-of-gilded-age-excess-and-the-enigmatic-life-and-death-of-jane-stanford",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Curated by Associate Curator of European Art, Patrick R. Crowley, JANE! celebrates the aesthetic and affective excesses of Jane Stanford, the Gilded Age founder and matriarch of Stanford University. Bringing together precious keepsakes, souvenirs, archaeological detritus, and sp…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "6d1496d9dee214a5",
+    "title": "Text Machines: Scarlet Thread of the Digital Order (1883-2026)",
+    "start": "2027-01-31T00:00:00-08:00",
+    "end": null,
+    "location": "Green Library, Bing Wing, Room Hohbach Hall, 459 Lasuen Mall, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/text-machines-scarlet-thread-of-the-digital-order-1883-2026",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Stanford Libraries now holds an 1883 edition of a rare book, Les laboureurs: poème tiré de Jocelyn, whose pages (text and ornaments) were entirely woven on a Jacquard loom by the firm of silk merchant Joseph-Alphonse Henry. This exhibition explores the cultural contexts and mate…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "8012a48b6e4ff4c2",
+    "title": "Winter Quarter: MD/MSPA – Last day of clerkships for Period 7.",
+    "start": "2027-01-31T00:00:00-08:00",
+    "end": null,
+    "location": null,
+    "url": "https://events.stanford.edu/event/mdmspa-last-day-of-clerkships-for-period-7",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": null,
+    "audience": "open_to_public"
+  },
+  {
+    "id": "d9a7d880d863c5f1",
+    "title": "Alcoholics Anonymous Sunday Meeting",
+    "start": "2027-01-31T09:00:00-08:00",
+    "end": "2027-01-31T10:00:00-08:00",
+    "location": "Rogers House, Room 102, 581 Capistrano Way",
+    "url": "https://events.stanford.edu/event/alcoholics-anonymous-meeting",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Weekly Sunday Alcoholics Anonymous Meeting on campus at Rogers House.",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "0df59c933b7eec12",
+    "title": "In Focus: Asian American Art from the Collection",
+    "start": "2027-01-31T10:00:00-08:00",
+    "end": "2027-01-31T17:00:00-08:00",
+    "location": "Cantor Arts Center, Room Ruth Levison Halperin Gallery, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/in-focus-asian-american-art-from-the-collection",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "In Focus: Asian American Art from the Collection showcases recent acquisitions made through the Cantor’s Asian American Art Initiative (AAAI), offering a glimpse into one of the fastest-growing areas of the museum’s collection. Many of the works on view are being presented for t…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "1b15a7794c635f08",
+    "title": "Al-Anon Sunday Meeting",
+    "start": "2027-01-31T11:00:00-08:00",
+    "end": "2027-01-31T12:00:00-08:00",
+    "location": "Rogers House, Room 102, 581 Capistrano Way",
+    "url": "https://events.stanford.edu/event/al-anon-sunday-meeting",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Weekly Al-Anon Sunday meeting at Rogers House. Al-Anon is a fellowship of people who have been affected by the substance abuse of a loved one.",
+    "audience": "stanford_only"
+  },
+  {
+    "id": "5b387402058b8990",
+    "title": "Patty Chang: surfacing",
+    "start": "2027-01-31T11:00:00-08:00",
+    "end": "2027-01-31T17:00:00-08:00",
+    "location": "Anderson Collection, Room Wisch Family Gallery, 314 Lomita Dr, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/patty-chang-surfacing",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Event Details: In surfacing, Patty Chang engages the ocean as a physical, geopolitical, and symbolic space, inviting you to consider the work of collection and recollection. Chang’s multimedia sculptural practice brings together archaeological remains from Point Alones Chinese F…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "7378abf368853ebf",
+    "title": "University Public Worship: Ecumenical Christian Service with Rev. Dr. T.L. Steinwert Preaching",
+    "start": "2027-01-31T11:00:00-08:00",
+    "end": "2027-01-31T12:00:00-08:00",
+    "location": "Memorial Church, 450 Jane Stanford Way, Building. 500, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/university-public-worship-ecumenical-christian-service-with-rev-dr-tl-steinwert-preaching",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Ecumenical Christian Service with Rev. Dr. T.L. Steinwert, Dean for Religious & Spiritual Life, preaching. University Public Worship gathers weekly for the religious, spiritual, ethical, and moral formation of the Stanford community. Rooted in the history and progressive Christi…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "b91020afbafe943c",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-31T13:00:00-08:00",
+    "end": "2027-01-31T14:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
+    "audience": "open_to_public"
+  },
+  {
+    "id": "e4760ea3bd9f12d4",
+    "title": "Public Tour | A Closer Look",
+    "start": "2027-01-31T15:00:00-08:00",
+    "end": "2027-01-31T16:00:00-08:00",
+    "location": "Cantor Arts Center, 328 Lomita Drive, Stanford, CA 94305",
+    "url": "https://events.stanford.edu/event/copy-of-public-tour-a-closer-look",
+    "source_name": "Stanford Events (Localist)",
+    "source_url": "https://events.stanford.edu/",
+    "description": "Discover new details, perspectives, and connections with Cantor’s “A Closer Look” tours. Led by a Stanford Student Guide or volunteer Museum Engagement Guide, each tour focuses on three to four artworks organized around a theme, providing participants with opportunities for cont…",
     "audience": "open_to_public"
   }
 ]
